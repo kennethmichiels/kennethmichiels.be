@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kenneth Michiels — Filmmaker & Creative Director</title>
+  <meta name="description" content="Kenneth Michiels is a Belgian filmmaker and creative director based in Ghent. Award-winning work across documentary, television, theatre, opera, branded storytelling and social impact." />
+  <style>
+    :root {
+      --bg: #0b0b0b;
+      --text: #f5f1e8;
+      --muted: #aaa39a;
+      --soft: #d9d1c4;
+      --line: rgba(245, 241, 232, 0.18);
+      --accent: #f5f1e8;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      min-height: 100%;
+      font-family: Arial, Helvetica, sans-serif;
+      background:
+        radial-gradient(circle at 15% 15%, rgba(245,241,232,0.08), transparent 30%),
+        radial-gradient(circle at 85% 85%, rgba(245,241,232,0.05), transparent 28%),
+        var(--bg);
+      color: var(--text);
+    }
+
+    body {
+      padding: 30px;
+    }
+
+    .page {
+      width: 100%;
+      min-height: calc(100vh - 60px);
+      border: 1px solid var(--line);
+      display: grid;
+      grid-template-columns: minmax(0, 1.25fr) minmax(320px, 0.75fr);
+    }
+
+    .main {
+      padding: clamp(32px, 6vw, 72px);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 60px;
+    }
+
+    .topline {
+      display: flex;
+      justify-content: space-between;
+      gap: 24px;
+      color: var(--muted);
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+    }
+
+    h1 {
+      font-size: clamp(52px, 9vw, 122px);
+      line-height: 0.88;
+      letter-spacing: -0.08em;
+      margin: 0 0 28px;
+      max-width: 920px;
+    }
+
+    .claim {
+      font-size: clamp(22px, 3vw, 40px);
+      line-height: 1.08;
+      letter-spacing: -0.045em;
+      max-width: 900px;
+      margin-bottom: 34px;
+      color: var(--soft);
+    }
+
+    .bio {
+      max-width: 760px;
+      font-size: 18px;
+      line-height: 1.55;
+      color: var(--muted);
+      margin-bottom: 42px;
+    }
+
+    .actions {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    a.button {
+      display: inline-block;
+      padding: 15px 22px;
+      border: 1px solid var(--accent);
+      color: var(--bg);
+      background: var(--accent);
+      text-decoration: none;
+      font-size: 15px;
+      border-radius: 999px;
+    }
+
+    a.link {
+      color: var(--text);
+      text-decoration: none;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 5px;
+      font-size: 15px;
+    }
+
+    .side {
+      border-left: 1px solid var(--line);
+      padding: clamp(28px, 4vw, 52px);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 40px;
+      background: rgba(255,255,255,0.015);
+    }
+
+    .block {
+      padding-bottom: 30px;
+      margin-bottom: 30px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .block:last-child {
+      border-bottom: 0;
+      margin-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .label {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+
+    .list {
+      font-size: 19px;
+      line-height: 1.42;
+      color: var(--text);
+    }
+
+    .note {
+      font-size: 15px;
+      line-height: 1.55;
+      color: var(--muted);
+    }
+
+    .quote {
+      font-size: clamp(22px, 3vw, 34px);
+      line-height: 1.08;
+      letter-spacing: -0.045em;
+      color: var(--soft);
+    }
+
+    .footer {
+      display: flex;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    @media (max-width: 900px) {
+      body { padding: 18px; }
+
+      .page {
+        grid-template-columns: 1fr;
+      }
+
+      .main {
+        padding: 30px 24px;
+      }
+
+      .side {
+        border-left: 0;
+        border-top: 1px solid var(--line);
+        padding: 28px 24px;
+      }
+
+      .topline, .footer {
+        flex-direction: column;
+        gap: 8px;
+      }
+
+      h1 {
+        font-size: clamp(48px, 17vw, 82px);
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <section class="main">
+      <div class="topline">
+        <div>Kenneth Michiels</div>
+        <div>Ghent · Brussels roots · Belgium</div>
+      </div>
+
+      <div>
+        <h1>Films with a pulse.</h1>
+
+        <div class="claim">
+          I make documentary-driven films, campaigns and cultural work for people and organisations who need more than content.
+        </div>
+
+        <p class="bio">
+          I am a Belgian filmmaker and creative director, trained at KASK and working across documentary, television, theatre, opera, branded storytelling and social impact. My work moves between the intimacy of real people and the scale of organisations: from Corona Diaries and VRT work to cultural films, campaigns and cinematic stories for brands and institutions.
+        </p>
+
+        <div class="actions">
+          <a class="button" href="mailto:info@moosetash.be">Start a conversation</a>
+          <a class="link" href="https://moosetash.be">Moose & Tash</a>
+        </div>
+      </div>
+
+      <div class="footer">
+        <div>Dutch · French · English</div>
+        <div>Documentary · Film · Campaigns · Culture</div>
+      </div>
+    </section>
+
+    <aside class="side">
+      <div>
+        <div class="block">
+          <div class="label">What I do</div>
+          <div class="list">
+            Documentary films<br />
+            Branded storytelling<br />
+            Social campaigns<br />
+            Cultural video<br />
+            Television & online series<br />
+            Theatre and opera film
+          </div>
+        </div>
+
+        <div class="block">
+          <div class="label">Selected context</div>
+          <div class="list">
+            VRT · Canvas · UGent<br />
+            Opera Ballet Vlaanderen<br />
+            NTGent · Unilin · PSA<br />
+            Colruyt Group · BRUSK
+          </div>
+        </div>
+
+        <div class="block">
+          <div class="label">Point of view</div>
+          <div class="note">
+            I am interested in people under pressure, systems that shape us, and stories that reveal something human, political or unexpected.
+          </div>
+        </div>
+      </div>
+
+      <div class="quote">
+        Not just a camera.<br />
+        A point of view.
+      </div>
+    </aside>
+  </main>
+</body>
+</html>
